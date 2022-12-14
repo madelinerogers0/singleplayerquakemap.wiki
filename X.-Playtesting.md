@@ -1,8 +1,14 @@
 After rethinking my ideas, I built out an untextured map that was subject to playtesting by my professor and peers.  
 # Results  
-Overall, my map seemed to be enjoyable to play. It got 4/5 stars.
+Overall, my map seemed to be enjoyable to play. It got 4/5 stars:
 ![Screenshot_20221214_025823](https://user-images.githubusercontent.com/92342179/207712529-1556a05e-3668-4ae9-8ab1-7046ce0a7df2.png)  
-One of the biggest issues seems to be navigation.  
+One of the biggest issues seems to be navigation:  
 ![Screenshot_20221214_025834](https://user-images.githubusercontent.com/92342179/207712747-47dd9b1b-9425-4624-a4f2-7107fbd338ba.png)  
-There were also a lot of issues with the button placement on the map. This was probably the most mentioned piece of feedback.  
-![Screenshot_20221214_025903](https://user-images.githubusercontent.com/92342179/207712894-ddfb25cc-fee5-4064-aef6-abc35bf81a52.png)
+There were also a lot of issues with the button placement on the map. This was probably the most mentioned piece of feedback:  
+![Screenshot_20221214_025903](https://user-images.githubusercontent.com/92342179/207712894-ddfb25cc-fee5-4064-aef6-abc35bf81a52.png)  
+
+# Takeaways  
+* Make sure to help direct the player with lighting and texture in the next phase  
+* Make the buttons clear as to what they do and where they are  
+* Fix the issues with the entities that aren't working
+ 
