@@ -1,0 +1,3 @@
+At this point in the process, I realized that given my time limit and the idea I had come up with originally I needed to make some changes. This led to the birth of the map I call "Warped Castle".  
+I stuck with the theme of a surreal castle, but I chose some different wads to use and a somewhat different layout. The top-down map from earlier served as the inspiration for the creation of the rest of the areas.  
+With these changes in mind, I continued building the rest of the map.
