@@ -8,6 +8,7 @@ One of the biggest issues seems to be navigation:
 ![Screenshot_20221214_030855](https://user-images.githubusercontent.com/92342179/207714227-c9b47e1d-b396-4e2c-b16e-0c8c0281edf3.png)
 
 There were also a lot of issues with the button placement on the map. This was probably the most mentioned piece of feedback:  
+
 ![Screenshot_20221214_025903](https://user-images.githubusercontent.com/92342179/207712894-ddfb25cc-fee5-4064-aef6-abc35bf81a52.png)  
 
 # Takeaways  
